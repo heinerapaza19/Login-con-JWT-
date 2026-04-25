@@ -12,7 +12,7 @@ Proyecto backend profesional desarrollado con **Spring Boot, Spring Security y J
 - 🪪 JWT (JSON Web Token)
 - 🐬 MySQL
 - 🧩 JPA / Hibernate
-- 🧠 Lombok
+- 🧠 Lombok 
 
 ---
 
@@ -25,24 +25,10 @@ Proyecto backend profesional desarrollado con **Spring Boot, Spring Security y J
 ✔ Protección de endpoints  
 ✔ API REST segura  
 
+
 ---
 
 # 🧪 🔥 DEMO DE USO
-
----
-
-## 📝 1. Registrar usuario
-
-```http
-POST http://localhost:8080/api/auth/register
-
-📦 Body:
-
-{
-  "username": "admin",
-  "password": "1234",
-  "roles": ["ROLE_ADMIN"]
-}
 🔑 2. Login (obtener token)
 POST http://localhost:8080/api/auth/login
 
@@ -65,17 +51,12 @@ GET http://localhost:8080/api/usuarios
 📌 Header:
 
 Authorization: Bearer TU_TOKEN
-🔒 📌 Rutas del sistema
-🟢 Públicas
-📝 /api/auth/register → Registrar usuario
-🔑 /api/auth/login → Login y obtener token
-🔴 Protegidas
-👤 /api/usuarios → Listar usuarios
-🔍 /api/usuarios/{id} → Buscar usuario
-✏️ /api/usuarios/{id} → Actualizar usuario
-❌ /api/usuarios/{id} → Eliminar usuario
+
+---
 🧠 🔄 Flujo del sistema
 Registro → Login → Token JWT → Acceso a rutas protegidas
+
+## 📝 1. Registrar usuario
 👨‍💻 Autor
 
 Desarrollado por Heiner Apaza 🚀
@@ -87,23 +68,3 @@ Proyecto educativo para aprender Spring Boot + JWT + Seguridad
 ✔ JWT implementado
 ✔ Seguridad completa
 ✔ Listo para frontend (Angular / React)
-
-
----
-
-# 💀🔥 LISTO CAUSA
-
-✔ ya no está duplicado  
-✔ ya está ordenado  
-✔ ya está tipo portafolio real  
-✔ ya parece proyecto de empresa  
-
----
-
-Si quieres el siguiente nivel 🔥 te puedo hacer:
-
-👉 :contentReference[oaicite:0]{index=0}  
-👉 :contentReference[oaicite:1]{index=1}  
-👉 o :contentReference[oaicite:2]{index=2}  
-
-y ya quedas nivel dev full stack real 💀🚀
